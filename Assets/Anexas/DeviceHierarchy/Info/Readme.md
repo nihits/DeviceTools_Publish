@@ -1,0 +1,61 @@
+# Device Hierarchy
+
+**Version:** 1.0.0
+**Unity Compatibility:** Unity 2021.3 LTS or higher
+
+## Overview
+
+Shows the game hierarchy on device without needing to connect to Unity Editor.
+
+## Features
+
+* Shows the game hierarchy on device without needing to connect to Unity Editor to see the game's internal state. 
+* Allows modifying game objects (and behaviors) being active, their transform, and temporarily allows removing materials on renderers.
+* May be used to test performance of the game on device by disabling selected game objects one by one.
+
+## Getting Started
+
+1.  **Importing the Package:**
+    *   Open your Unity project.
+    *   Go to `Window > Package Manager`.
+    *   Navigate to "My Assets," find "Device Hierarchy," and click "Download" then "Import."
+2.  **Initial Setup:**
+    *   To see the list set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to true anywhere in the project;
+    *   To remove the list set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to false anywhere in the project;
+
+3.  **Basic Usage:**
+    *   Navigate through the hierarchy panel by clicking on arrow buttons.
+
+## Advanced Usage / Customization
+    *   Modify certain values such as game objects, behaviours being active, transform values, testing impact of temporarily removing materials from renderers.
+    *   To see details of a component added by your code, or a unity component that is not currently supported in existing version of DeviceHeirarchy to show its details,
+        add a static class in your project named DeviceHierarchyComponentHandlerExternal
+        and add a function with signature public static void HandleComponent(this YourComponent _currentComponent)
+        write IMGUI code in the function to display details of the component.
+        See example file in the package at Examples/Scripts/DeviceHierarchyComponentHandlerExternal.cs
+
+## Requirements
+
+*   Unity 2021.3+
+*   Edit > Project Settings > Player > Other Settings > Active Input Handling should be set to 'Input Manager (Old)' or 'Both'
+
+## Troubleshooting
+
+*   Not all components/behaviors show their details.
+
+## Support
+
+For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
+
+## Release Notes
+
+### Version 1.0.0 - Sep 24, 2025
+*   Initial release.
+
+## Legal / Licensing
+
+See Unity Asset Store End User License Agreement (EULA)
+
+---
+
+**Thank you for choosing Device Hierarchy! We hope it enhances your Unity projects.**

@@ -1,6 +1,6 @@
 # Device Hierarchy
 
-**Version:** 1.0.0
+**Version:** 1.1.0
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -49,7 +49,10 @@ For any questions, issues, or feature requests, documentation update, please con
 
 ## Release Notes
 
-### Version 1.0.0 - Sep 24, 2025
+### Version 1.1.0 - Feb 06, 2026
+    Upgrade to Unity 6.3.6f1
+
+### Version 1.0.0 - Jan 23, 2026
 *   Initial release.
 
 ## Legal / Licensing
@@ -58,4 +61,4 @@ See Unity Asset Store End User License Agreement (EULA)
 
 ---
 
-**Thank you for choosing Device Hierarchy! We hope it enhances your Unity projects.**
+**Thank you for choosing Device Hierarchy. We hope it enhances your Unity projects.**

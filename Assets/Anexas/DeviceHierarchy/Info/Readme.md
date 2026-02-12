@@ -1,6 +1,6 @@
 # Device Hierarchy
 
-**Version:** 1.1.1
+**Version:** 1.1.2
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -49,7 +49,10 @@ For any questions, issues, or feature requests, documentation update, please con
 
 ## Release Notes
 
-### Version 1.1.1 - Feb 06, 2026
+### Version 1.1.2 - Feb 12, 2026
+    Upgrade to Unity 6.3.8f1
+
+### Version 1.1.1 - Feb 09, 2026
     Upgrade to Unity 6.3.7f1
 
 ### Version 1.1.0 - Feb 06, 2026

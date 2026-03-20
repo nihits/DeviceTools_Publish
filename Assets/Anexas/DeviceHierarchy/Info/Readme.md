@@ -1,6 +1,6 @@
 # Device Hierarchy
 
-**Version:** 1.1.4
+**Version:** 1.1.5
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -48,6 +48,11 @@ Shows the game hierarchy on device without needing to connect to Unity Editor.
 For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
 
 ## Release Notes
+
+### Version 1.1.5 - Mar 20, 2026
+    Upgrade to Unity 6.3.11f1
+    * Adding Colors to FPS Counter.
+    * Making FPS Colors a range.
 
 ### Version 1.1.4 - Mar 20, 2026
     Upgrade to Unity 6.3.10f1

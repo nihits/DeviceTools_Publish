@@ -1,6 +1,6 @@
 # Device Memory Profiler
 
-**Version:** 1.1.3
+**Version:** 1.1.4
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -48,6 +48,9 @@ For any questions, issues, or feature requests, documentation update, please con
 
 ## Release Notes
 
+### Version 1.1.4 - Mar 20, 2026
+    Upgrade to Unity 6.3.10f1
+
 ### Version 1.1.3 - Feb 22, 2026
     Upgrade to Unity 6.3.9f1
 
@@ -58,7 +61,7 @@ For any questions, issues, or feature requests, documentation update, please con
     Upgrade to Unity 6.3.7f1
 
 ### Version 1.1.0 - Feb 06, 2026
-*   Initial release.
+    Initial release.
 
 ## Legal / Licensing
 

@@ -1,6 +1,6 @@
 # Device Hierarchy
 
-**Version:** 1.1.3
+**Version:** 1.1.4
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -49,6 +49,11 @@ For any questions, issues, or feature requests, documentation update, please con
 
 ## Release Notes
 
+### Version 1.1.4 - Mar 20, 2026
+    Upgrade to Unity 6.3.10f1
+    * Make FPS depend on GPU Time as well.
+    * Resetting _showUntilRecursion on resetting component.
+
 ### Version 1.1.3 - Feb 22, 2026
     Upgrade to Unity 6.3.9f1
 
@@ -62,7 +67,7 @@ For any questions, issues, or feature requests, documentation update, please con
     Upgrade to Unity 6.3.6f1
 
 ### Version 1.0.0 - Jan 23, 2026
-*   Initial release.
+    Initial release.
 
 ## Legal / Licensing
 

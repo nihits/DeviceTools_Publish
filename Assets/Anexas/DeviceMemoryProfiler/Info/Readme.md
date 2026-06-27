@@ -1,6 +1,6 @@
 # Device Memory Profiler
 
-**Version:** 1.1.12
+**Version:** 1.1.13
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -47,6 +47,9 @@ Shows a list of all Unity Objects and how much memory they consume on the target
 For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
 
 ## Release Notes
+
+### Version 1.1.13 - Jun 26, 2026
+    Upgrade to Unity 6.5.1f1
 
 ### Version 1.1.12 - Jun 20, 2026
     Upgrade to Unity 6.5.0f1

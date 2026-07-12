@@ -1,6 +1,6 @@
 # Device Hierarchy
 
-**Version:** 1.1.13
+**Version:** 1.1.14
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -48,6 +48,10 @@ Shows the game hierarchy on device without needing to connect to Unity Editor.
 For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
 
 ## Release Notes
+
+### Version 1.1.14 - Jul 13, 2026
+    Upgrade to Unity 6.5.3f1
+    Open only one VolumeComponent and ParticleSystemModule at a time to avoid clutter
 
 ### Version 1.1.13 - Jun 26, 2026
     Upgrade to Unity 6.5.1f1

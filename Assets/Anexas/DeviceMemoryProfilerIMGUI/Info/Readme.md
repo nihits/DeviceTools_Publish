@@ -1,6 +1,6 @@
-# Device Memory Profiler
+# Device Memory Profiler IMGUI
 
-**Version:** 1.1.15
+**Version:** 1.2.0
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -20,10 +20,10 @@ Shows a list of all Unity Objects and how much memory they consume on the target
 1.  **Importing the Package:**
     *   Open your Unity project.
     *   Go to `Window > Package Manager`.
-    *   Navigate to "My Assets," find "Device Memory Profiler," and click "Download" then "Import."
+    *   Navigate to "My Assets," find "Device Memory Profiler IMGUI," and click "Download" then "Import."
 2.  **Initial Setup:**
-    *   To see the list set the flag Anexas.DeviceTools.DeviceMemoryProfiler.Instance.Show to true anywhere in the project;
-    *   To remove the list set the flag Anexas.DeviceTools.DeviceMemoryProfiler.Instance.Show to false anywhere in the project;
+    *   To see the list set the flag Anexas.DeviceToolsIMGUI.DeviceMemoryProfilerIMGUI.Instance.Show to true anywhere in the project;
+    *   To remove the list set the flag Anexas.DeviceToolsIMGUI.DeviceMemoryProfilerIMGUI.Instance.Show to false anywhere in the project;
 
 3.  **Basic Usage:**
     *   By default on clicking Check button you will see all unity objects in the scene sorted by memory
@@ -47,6 +47,9 @@ Shows a list of all Unity Objects and how much memory they consume on the target
 For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
 
 ## Release Notes
+
+### Version 1.2.0 - Jul 30, 2026
+    Renamed to DeviceMemoryProfilerIMGUI
 
 ### Version 1.1.15 - Jul 30, 2026
     Upgrade to Unity 6.5.6f1
@@ -100,4 +103,4 @@ See Unity Asset Store End User License Agreement (EULA)
 
 ---
 
-**Thank you for choosing Device Memory Profiler. We hope it enhances your Unity projects.**
+**Thank you for choosing Device Memory Profiler IMGUI. We hope it enhances your Unity projects.**

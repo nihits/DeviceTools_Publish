@@ -1,6 +1,6 @@
-# Device Hierarchy
+# Device Hierarchy IMGUI
 
-**Version:** 1.1.15
+**Version:** 1.2.0
 **Unity Compatibility:** Unity 2021.3 LTS or higher
 
 ## Overview
@@ -18,10 +18,10 @@ Shows the game hierarchy on device without needing to connect to Unity Editor.
 1.  **Importing the Package:**
     *   Open your Unity project.
     *   Go to `Window > Package Manager`.
-    *   Navigate to "My Assets," find "Device Hierarchy," and click "Download" then "Import."
+    *   Navigate to "My Assets," find "Device Hierarchy IMGUI," and click "Download" then "Import."
 2.  **Initial Setup:**
-    *   To see the list set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to true anywhere in the project;
-    *   To remove the list set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to false anywhere in the project;
+    *   To see the list set the flag Anexas.DeviceToolsIMGUI.DeviceHierarchyIMGUI.Instance.Show to true anywhere in the project;
+    *   To remove the list set the flag Anexas.DeviceToolsIMGUI.DeviceHierarchyIMGUI.Instance.Show to false anywhere in the project;
 
 3.  **Basic Usage:**
     *   Navigate through the hierarchy panel by clicking on arrow buttons.
@@ -29,10 +29,10 @@ Shows the game hierarchy on device without needing to connect to Unity Editor.
 ## Advanced Usage / Customization
     *   Modify certain values such as game objects, behaviours being active, transform values, testing impact of temporarily removing materials from renderers.
     *   To see details of a component added by your code, or a unity component that is not currently supported in existing version of DeviceHeirarchy to show its details,
-        add a static class in your project named DeviceHierarchyComponentHandlerExternal
+        add a static class in your project named DeviceHierarchyIMGUIComponentHandlerExternal
         and add a function with signature public static void HandleComponent(this YourComponent _currentComponent)
         write IMGUI code in the function to display details of the component.
-        See example file in the package at Examples/Scripts/DeviceHierarchyComponentHandlerExternal.cs
+        See example file in the package at Examples/Scripts/DeviceHierarchyIMGUIComponentHandlerExternal.cs
 
 ## Requirements
 
@@ -48,6 +48,9 @@ Shows the game hierarchy on device without needing to connect to Unity Editor.
 For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
 
 ## Release Notes
+
+### Version 1.2.0 - Jul 30, 2026
+    Renamed to DeviceHierarchyIMGUI
 
 ### Version 1.1.15 - Jul 30, 2026
     Upgrade to Unity 6.5.6f1
@@ -114,4 +117,4 @@ See Unity Asset Store End User License Agreement (EULA)
 
 ---
 
-**Thank you for choosing Device Hierarchy. We hope it enhances your Unity projects.**
+**Thank you for choosing Device Hierarchy IMGUI. We hope it enhances your Unity projects.**

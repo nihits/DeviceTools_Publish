@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Anexas/DeviceHierarchy/Examples/Pipelines/BuiltIn/Scenes/TestDeviceHierarchySceneBuiltIn.unity
-    guid: 2e09fbee977284259982871f864c691f
+    path: Assets/Anexas/DeviceHierarchy/Examples/Pipelines/URP/Scenes/TestDeviceHierarchySceneURP.unity
+    guid: af4e954c88eb343ad8053d78fb646d31
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 0ea59036be0e7460388523319cd62fa4, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}

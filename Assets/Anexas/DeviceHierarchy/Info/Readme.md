@@ -1,16 +1,18 @@
-# Device Hierarchy
+# Device Hierarchy PRO
 
-**Version:** 1.1.15
-**Unity Compatibility:** Unity 2021.3 LTS or higher
+**Version:** 2.0.0
+**Unity Compatibility:** Unity 2022.3 LTS or higher
 
 ## Overview
 
-Shows the game hierarchy on device without needing to connect to Unity Editor.
+Shows the game hierarchy and inspector panels on target device.
+Also shows FPS, CPU and GPU times.
+Works with both new and old input systems.
 
 ## Features
 
 * Shows the game hierarchy on device without needing to connect to Unity Editor to see the game's internal state. 
-* Allows modifying game objects (and behaviors) being active, their transform, and temporarily allows removing materials on renderers.
+* Allows modifying game objects and components.
 * May be used to test performance of the game on device by disabling selected game objects one by one.
 
 ## Getting Started
@@ -18,94 +20,38 @@ Shows the game hierarchy on device without needing to connect to Unity Editor.
 1.  **Importing the Package:**
     *   Open your Unity project.
     *   Go to `Window > Package Manager`.
-    *   Navigate to "My Assets," find "Device Hierarchy," and click "Download" then "Import."
+    *   Navigate to "My Assets," find "Device Hierarchy PRO," and click "Download" then "Import."
 2.  **Initial Setup:**
-    *   To see the list set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to true anywhere in the project;
-    *   To remove the list set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to false anywhere in the project;
+    *   To see the list set the boolean Anexas.DeviceTools.DeviceHierarchy.Instance.Show to true on any event in the project.
+    *   To see an example open the /Anexas/DeviceHierarchy/Examples/Pipelines/URP/ScenesTestDeviceHierarchySceneURP scene and tap on the Cube.
 
 3.  **Basic Usage:**
-    *   Navigate through the hierarchy panel by clicking on arrow buttons.
-
-## Advanced Usage / Customization
-    *   Modify certain values such as game objects, behaviours being active, transform values, testing impact of temporarily removing materials from renderers.
-    *   To see details of a component added by your code, or a unity component that is not currently supported in existing version of DeviceHeirarchy to show its details,
-        add a static class in your project named DeviceHierarchyComponentHandlerExternal
-        and add a function with signature public static void HandleComponent(this YourComponent _currentComponent)
-        write IMGUI code in the function to display details of the component.
-        See example file in the package at Examples/Scripts/DeviceHierarchyComponentHandlerExternal.cs
+    *   A window will open up showing the hierarchy panel. If you click on arrow button next to a game object, the Inspector panel shows up.
+    *   To remove the window click on the red button in the top left corner of the window or set the flag Anexas.DeviceTools.DeviceHierarchy.Instance.Show to false anywhere in the project.
+    *   You may also minimize the panel by pressing yellow button.
+    *   You can press the FPS button and see the FPS value and CPU/GPU timings, disable/enable the VSync.
+    *   With FPS showing, you can minimize the window with only FPS values showing in horizontal or vertical layout.
+    *   Navigate through the hierarchy panel by clicking on arrow buttons next to game objects/components in the list hierarchy and inspector panel.
+    *   The Game Objects and Components do not auto refresh. In order to refresh please press the Refresh Button at the top right corner.
 
 ## Requirements
-
-*   Unity 2021.3+
-*   Edit > Project Settings > Player > Other Settings > Active Input Handling should be set to 'Input Manager (Old)' or 'Both'
+    *   Unity 2022.3+
+    *   Works with New as well as old Input System.
 
 ## Troubleshooting
+    *   When New Input System is downloaded but PlayerSettings->OtherSettings->ActiveInputHandling is set to Input Manager (Old), you may need to restart the editor more than once. 
+    *   While navigating nested objects inside a component, it is advicible to not go beyond 2nd level of nesting for optimal performance. 
 
-*   Not all components/behaviors show their details.
+## Known Issues
+    *   Values modified inside Particle System-> (Modules) of type "MinMaxCurve" or "MinMaxGradient" are not saved.
+    *   The Game Objects and Components do not auto refresh. 
 
 ## Support
-
-For any questions, issues, or feature requests, documentation update, please contact me at nihits@yahoo.com.
+For any questions, issues, feature requests, please contact me at nihits@yahoo.com.
 
 ## Release Notes
 
-### Version 1.1.15 - Jul 30, 2026
-    Upgrade to Unity 6.5.6f1
-    Group Particle Systems and Volumes
-    UI cleanup
-    Fixed a selection issue
-
-### Version 1.1.14 - Jul 13, 2026
-    Upgrade to Unity 6.5.3f1
-    Open only one VolumeComponent and ParticleSystemModule at a time to avoid clutter
-
-### Version 1.1.13 - Jun 26, 2026
-    Upgrade to Unity 6.5.1f1
-
-### Version 1.1.12 - Jun 20, 2026
-    Upgrade to Unity 6.5.0f1
-
-### Version 1.1.11 - Mar 10, 2026
-    Upgrade to Unity 6.4.6f1
-
-### Version 1.1.10 - Apr 26, 2026
-    Upgrade to Unity 6.4.4f1
-
-### Version 1.1.9 - Apr 12, 2026
-    Upgrade to Unity 6.4.2f1
-
-### Version 1.1.8 - Apr 02, 2026
-    Upgrade to Unity 6.4.1f1
-
-### Version 1.1.7 - Mar 28, 2026
-    * on Minimize, allow showing FPS
-
-### Version 1.1.6 - Mar 20, 2026
-    Upgrade to Unity 6.4.0f1
-
-### Version 1.1.5 - Mar 20, 2026
-    Upgrade to Unity 6.3.11f1
-    * Adding Colors to FPS Counter.
-    * Making FPS Colors a range.
-
-### Version 1.1.4 - Mar 20, 2026
-    Upgrade to Unity 6.3.10f1
-    * Make FPS depend on GPU Time as well.
-    * Resetting _showUntilRecursion on resetting component.
-
-### Version 1.1.3 - Feb 22, 2026
-    Upgrade to Unity 6.3.9f1
-
-### Version 1.1.2 - Feb 12, 2026
-    Upgrade to Unity 6.3.8f1
-
-### Version 1.1.1 - Feb 09, 2026
-    Upgrade to Unity 6.3.7f1
-
-### Version 1.1.0 - Feb 06, 2026
-    Upgrade to Unity 6.3.6f1
-
-### Version 1.0.0 - Jan 23, 2026
+### Version 2.0.0 - Sep 03, 2026
     Initial release.
 
 ## Legal / Licensing
@@ -114,4 +60,4 @@ See Unity Asset Store End User License Agreement (EULA)
 
 ---
 
-**Thank you for choosing Device Hierarchy. We hope it enhances your Unity projects.**
+**Thank you for choosing Device Hierarchy PRO. We hope it enhances your Unity projects.**

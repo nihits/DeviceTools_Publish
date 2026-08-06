@@ -12,18 +12,13 @@ namespace Anexas.Test
             Anexas.DeviceTools.DeviceHierarchy.Instance.Show = !Anexas.DeviceTools.DeviceHierarchy.Instance.Show;
         }
 
-#if ENABLE_LEGACY_INPUT_MANAGER
-        private void OnMouseDown()
-        {
-            ToggleDeviceHierarchy();
-        }
-#elif ENABLE_INPUT_SYSTEM
+#if ENABLE_INPUT_SYSTEM
         public void OnClick(InputValue value)
         {
             if (!value.isPressed)
             {
                 Vector2 position = (Touchscreen.current != null && Touchscreen.current.enabled) ?
-                                        Touchscreen.current.primaryTouch.position.ReadValue(): 
+                                        Touchscreen.current.primaryTouch.position.ReadValue() :
                                             Mouse.current.position.ReadValue();
 
                 if (Camera.main != null)
@@ -40,6 +35,11 @@ namespace Anexas.Test
                     }
                 }
             }
+        }
+#elif ENABLE_LEGACY_INPUT_MANAGER
+        private void OnMouseDown()
+        {
+            ToggleDeviceHierarchy();
         }
 #endif
 

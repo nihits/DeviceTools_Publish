@@ -12,12 +12,7 @@ namespace Anexas.Test
             Anexas.DeviceTools.DeviceMemoryProfiler.Instance.Show = !Anexas.DeviceTools.DeviceMemoryProfiler.Instance.Show;
         }
 
-#if ENABLE_LEGACY_INPUT_MANAGER
-        private void OnMouseDown()
-        {
-            ToggleDeviceMemoryProfiler();
-        }
-#elif ENABLE_INPUT_SYSTEM
+#if ENABLE_INPUT_SYSTEM
         public void OnClick(InputValue value)
         {
             if (!value.isPressed)
@@ -40,6 +35,11 @@ namespace Anexas.Test
                     }
                 }
             }
+        }
+#elif ENABLE_LEGACY_INPUT_MANAGER
+        private void OnMouseDown()
+        {
+            ToggleDeviceMemoryProfiler();
         }
 #endif
 

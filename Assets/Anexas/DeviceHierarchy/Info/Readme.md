@@ -51,7 +51,7 @@ For any questions, issues, feature requests, please contact me at nihits@yahoo.c
 
 ## Release Notes
 
-### Version 2.0.0 - Sep 03, 2026
+### Version 2.0.0 - Sep 19, 2026
     Initial release.
 
 ## Legal / Licensing

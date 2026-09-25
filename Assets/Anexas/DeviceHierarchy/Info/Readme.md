@@ -1,6 +1,6 @@
 # Device Hierarchy PRO
 
-**Version:** 2.0.0
+**Version:** 2.0.1
 **Unity Compatibility:** Unity 2022.3 LTS or higher
 
 ## Overview
@@ -21,9 +21,10 @@ Works with both new and old input systems.
     *   Open your Unity project.
     *   Go to `Window > Package Manager`.
     *   Navigate to "My Assets," find "Device Hierarchy PRO," and click "Download" then "Import."
+
 2.  **Initial Setup:**
-    *   To see the list set the boolean Anexas.DeviceTools.DeviceHierarchy.Instance.Show to true on any event in the project.
-    *   To see an example open the /Anexas/DeviceHierarchy/Examples/Pipelines/URP/ScenesTestDeviceHierarchySceneURP scene and tap on the Cube.
+    *   To see the hierarchy panel please set the boolean Anexas.DeviceTools.DeviceHierarchy.Instance.Show to true on any event in the project.
+    *   To see an example open the /Anexas/DeviceHierarchy/Examples/Pipelines/URP/ScenesTestDeviceHierarchySceneURP scene and click on the Cube.
 
 3.  **Basic Usage:**
     *   A window will open up showing the hierarchy panel. If you click on arrow button next to a game object, the Inspector panel shows up.
@@ -37,6 +38,7 @@ Works with both new and old input systems.
 ## Requirements
     *   Unity 2022.3+
     *   Works with New as well as old Input System.
+    *   At this time the product is meant to be used as is and customization or editing is not available.
 
 ## Troubleshooting
     *   When New Input System is downloaded but PlayerSettings->OtherSettings->ActiveInputHandling is set to Input Manager (Old), you may need to restart the editor more than once. 
@@ -51,6 +53,8 @@ For any questions, issues, feature requests, please contact me at nihits@yahoo.c
 
 ## Release Notes
 
+### Version 2.0.1 - Sep 25, 2026
+    Upgraded to Unity 6.6.3f1
 ### Version 2.0.0 - Sep 19, 2026
     Initial release.
 

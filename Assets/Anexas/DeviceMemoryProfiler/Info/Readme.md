@@ -1,6 +1,6 @@
 # Device Memory Profiler PRO
 
-**Version:** 2.0.0
+**Version:** 2.0.1
 **Unity Compatibility:** Unity 2022.3 LTS or higher
 
 ## Overview
@@ -23,12 +23,13 @@ Works with both new and old input systems.
     *   Open your Unity project.
     *   Go to `Window > Package Manager`.
     *   Navigate to "My Assets," find "Device Memory Profiler PRO," and click "Download" then "Import."
+
 2.  **Initial Setup:**
     *   To see the list set the boolean Anexas.DeviceTools.DeviceMemoryProfiler.Instance.Show to true on any event in the project.
     *   To see an example open the /Anexas/DeviceMemoryProfiler/Examples/Pipelines/URP/ScenesTestDeviceMemoryProfilerSceneURP scene and tap on the Sphere.
 
 3.  **Basic Usage:**
-    *   A window will open up showing the memory prfiler window. If you click on Check button you will see in a list all unity objects in the scene sorted by memory.
+    *   A panel will open up showing the memory profiler setup. If you click on Check button you will see in a list all unity objects in the scene sorted by memory.
     *   To remove the window click on the red button in the top left corner of the window or set the flag Anexas.DeviceTools.DeviceMemoryProfiler.Instance.Show to false anywhere in the project.
     *   You may also minimize the panel by pressing yellow button.
 
@@ -40,6 +41,7 @@ Works with both new and old input systems.
 ## Requirements
     *   Unity 2022.3+
     *   Works with New as well as old Input System.
+    *   At this time the product is meant to be used as is and customization or editing is not available.
 
 ## Troubleshooting
     *   When New Input System is downloaded but PlayerSettings->OtherSettings->ActiveInputHandling is set to Input Manager (Old), you may need to restart the editor more than once. 
@@ -54,6 +56,8 @@ For any questions, issues, feature requests, please contact me at nihits@yahoo.c
 
 ## Release Notes
 
+### Version 2.0.1 - Sep 25, 2026
+    Upgrade to Unity 6.6.3f1
 ### Version 2.0.0 - Sep 19, 2026
     Initial release.
 

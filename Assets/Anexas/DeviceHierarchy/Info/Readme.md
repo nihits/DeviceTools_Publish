@@ -1,6 +1,6 @@
 # Device Hierarchy PRO
 
-**Version:** 2.0.3
+**Version:** 2.0.4
 **Unity Compatibility:** Unity 2022.3 LTS or higher
 
 ## Overview
@@ -53,6 +53,8 @@ For any questions, issues, feature requests, please contact me at nihits@yahoo.c
 
 ## Release Notes
 
+### Version 2.0.4 - Dec 05, 2026
+    Upgrade to Unity 6.6.12f1
 ### Version 2.0.3 - Nov 06, 2026
     Upgrade to Unity 6.6.8f1
 ### Version 2.0.2 - Oct 01, 2026
